@@ -36,13 +36,12 @@
     will share about this project, the approach taken and what it has achieved so
     far. He will also cover the open challenges, and how the approach could scale
     to other commodities and regions
-  bio: Shirish is a senior fellow at Stockholm Environment Institute, and the Product
-    Lead for Trase, the Transparency for Sustainable Economies platform. He is a product
-    manager with experience in the design and implementation of social-impact technology.
-    Before joining SEI, he worked developing ICT4D tools for reputable nonprofits
-    and foundations in Asia and Africa. He holds a Masters degree in Globalisation,
-    Business, and Development from the Institute of Development Studies in Brighton,
-    UK.
+  bio: Jailson Soares is a Data Scientist on the Trase team within the Global Agendas,
+    Climate and Systems Division at Stockholm Environment Institute (SEI) Headquarters.
+    Supporting Trase&#x27;s supply-chain mapping work, he focuses on combining high-resolution
+    satellite imagery, geospatial foundation models (AlphaEarth and Clay), and large
+    language models (Gemini 2.5 Pro) with registry and mapping data to identify agricultural
+    infrastructure and link physical assets to corporate entities.
   is_cain: true
 - id: '2027-02-25'
   date: '2027-02-25'
